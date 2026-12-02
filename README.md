@@ -10,9 +10,9 @@ Machine learning on clinical data: predicting **breast cancer malignancy** and *
 
 | Notebook | Task | Data | Model |
 |---|---|---|---|
-| `notebooks/01_breast_cancer.ipynb` | Classify tumors as benign or malignant | 213 rows, 205 after cleaning | Decision Tree |
-| `notebooks/02_heart_disease.ipynb` | Predict presence of heart disease | 270 rows, 14 columns | Decision Tree |
-| `notebooks/03_diabetes_eda.ipynb` | Exploratory analysis of diabetes risk factors | 768 rows, 9 columns | EDA only |
+| `notebooks/cancer.ipynb` | Classify tumors as benign or malignant | 213 rows, 205 after cleaning | Decision Tree |
+| `notebooks/heart.ipynb` | Predict presence of heart disease | 270 rows, 14 columns | Decision Tree |
+| `notebooks/diabetes.ipynb` | Exploratory analysis of diabetes risk factors | 768 rows, 9 columns | EDA only |
 
 ---
 
@@ -118,9 +118,9 @@ health-disease-prediction-ml/
 │   ├── Heart_Disease_Prediction.csv
 │   └── diabetes.csv
 └── notebooks/
-    ├── 01_breast_cancer.ipynb
-    ├── 02_heart_disease.ipynb
-    └── 03_diabetes_eda.ipynb
+    ├── cancer.ipynb
+    ├── heart.ipynb
+    └── diabetes.ipynb
 ```
 
 ## How to run
@@ -135,13 +135,6 @@ jupyter notebook
 ```
 
 Open any notebook in `notebooks/` and run all cells. Data paths are relative (`../data/...`).
-
-## Datasets
-
-Public datasets used for learning purposes:
-- Breast cancer: [add source link]
-- Heart disease: [add source link]
-- Pima Indians Diabetes: [add source link]
 
 ## Author
 
